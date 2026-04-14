@@ -1,0 +1,228 @@
+/* CSS Variables / Design System */
+:root {
+  /* Color Palette - Vibrant Medical Monitoring Colors */
+  --safe-color: #00ff66;     /* Vibrant Neon Green */
+  --warning-color: #ffaa00;  /* Vibrant Neon Orange */
+  --danger-color: #ff3333;   /* Vibrant Neon Red */
+  
+  --bg-dark: #06142e;        /* Deep navy background as requested */
+  --bg-accent: #0f2756;
+  
+  /* Glassmorphism settings */
+  --card-bg: rgba(15, 39, 86, 0.4);
+  --card-border: rgba(255, 255, 255, 0.15);
+  --card-border-glow: rgba(255, 255, 255, 0.05);
+  --header-bg: rgba(6, 20, 46, 0.85);
+
+  --text-main: #ffffff;
+  --text-muted: #94a3b8;
+  --text-accent: #60a5fa;
+  
+  /* Typography */
+  --font-base: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Outfit', var(--font-base);
+  
+  /* Radii & Effects */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  
+  --shadow-glow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --card-drop-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.4);
+  
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-base);
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  position: relative;
+  /* Premium Dark Navy Background */
+  background: radial-gradient(circle at 50% -20%, var(--bg-accent) 0%, var(--bg-dark) 80%);
+  background-attachment: fixed;
+  transition: background-color var(--transition-smooth), color var(--transition-smooth);
+}
+
+/* Light Mode Overrides (if required, but keeping base navy for dark styling) */
+body.light-mode {
+  /* Ignored for strict medical dark theme, but kept for compatibility */
+  --bg-dark: #f0f4f8;
+  --bg-accent: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.7);
+  --card-border: rgba(0, 0, 0, 0.1);
+  --header-bg: rgba(240, 244, 248, 0.85);
+  --text-main: #0f172a;
+  --text-muted: #475569;
+  --text-accent: #2563eb;
+  background: radial-gradient(circle at top right, #ffffff 0%, #e2e8f0 100%);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Button Component */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-base);
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+  transition: all var(--transition-fast);
+  outline: none;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+  color: var(--text-main);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-primary:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 20px rgba(255, 255, 255, 0.1);
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.btn-secondary:hover {
+  background: linear-gradient(135deg, #4f8ef7, #3b82f6);
+  box-shadow: 0 8px 25px rgba(59, 130, 246, 0.5);
+}
+
+.btn-secondary.running {
+  background: linear-gradient(135deg, var(--danger-color), #c21515);
+  box-shadow: 0 6px 20px rgba(255, 51, 51, 0.4);
+}
+
+.btn-secondary.running:hover {
+  background: linear-gradient(135deg, #ff4d4d, var(--danger-color));
+}
+
+/* Icon Button */
+.icon-btn {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--card-border);
+  color: var(--text-main);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-size: 1.25rem;
+  backdrop-filter: blur(5px);
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.1);
+}
+
+/* Loading Screen */
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  background-color: var(--bg-dark);
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.6s ease, visibility 0.6s ease;
+}
+
+.loading-screen.fade-out {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loading-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  position: relative;
+}
+
+.loading-content svg {
+  color: var(--text-accent);
+  width: 80px;
+  height: 80px;
+  z-index: 2;
+  filter: drop-shadow(0 0 15px rgba(96, 165, 250, 0.6));
+}
+
+.loading-content h2 {
+  font-size: 2rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  z-index: 2;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.pulse-ring {
+  position: absolute;
+  top: 18px;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid var(--text-accent);
+  animation: loadingPulse 2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.2);
+  border-radius: 6px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.4);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}

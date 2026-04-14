@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IntelliBand | About Project</title>
+    <!-- Modern Typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body id="app-body">
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+            <h2>IntelliBand</h2>
+            <div class="pulse-ring"></div>
+        </div>
+    </div>
+
+    <!-- Application Header -->
+    <header class="top-header">
+        <div class="header-left">
+            <a href="index.html" class="logo" style="text-decoration: none;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+                </svg>
+                IntelliBand
+            </a>
+            <h1 class="page-title">Head Impact Monitoring System</h1>
+            <nav class="header-nav">
+                <a href="index.html" class="nav-link">Dashboard</a>
+            </nav>
+        </div>
+        <div class="header-right">
+            <div class="header-controls">
+                <button id="btn-theme" class="icon-btn" title="Toggle Theme">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <main class="dashboard-main about-main">
+        <section class="card article-card">
+            <div class="card-header">
+                <h2>About IntelliBand</h2>
+            </div>
+            <div class="card-content prose">
+                <div class="about-section">
+                    <h3>What is IntelliBand?</h3>
+                    <p>IntelliBand is an advanced, real-time head impact monitoring system designed for athletes, industrial workers, and individuals in high-risk environments. It continuously tracks acceleration and rotational forces to detect potential concussive events and trigger immediate alerts.</p>
+                </div>
+                
+                <div class="about-section">
+                    <h3>How it Works</h3>
+                    <p>The wearable device streams high-frequency motion data via serial communication to this dashboard. The dashboard processes the live telemetry—measuring G-forces and angular velocity—against medical safety thresholds. When critical forces are detected, visual and auditory alarms alert coaches, supervisors, or medical personnel instantly.</p>
+                </div>
+
+                <div class="about-section">
+                    <h3>Risk Levels Explained</h3>
+                    <ul class="risk-list">
+                        <li><span class="history-risk safe">SAFE</span> Normal movement. Forces are within standard safe operational thresholds.</li>
+                        <li><span class="history-risk warning">WARNING</span> Elevated forces detected. Monitor the individual closely for symptoms.</li>
+                        <li><span class="history-risk danger">DANGER</span> Concussive-level impact threshold breached. Immediate medical evaluation is recommended.</li>
+                    </ul>
+                </div>
+
+                <div class="about-section">
+                    <h3>Hardware Components</h3>
+                    <div class="grid-2-cols">
+                        <div class="hardware-box">
+                            <h4>ESP32 Microcontroller</h4>
+                            <p>A low-power, highly-integrated Wi-Fi and Bluetooth MCU functioning as the core microprocessor. It handles data polling, minimal filtering, and streams serial data robustly.</p>
+                        </div>
+                        <div class="hardware-box">
+                            <h4>ICM-20948 IMU</h4>
+                            <p>A world's lowest power 9-axis motion tracking device. We utilize its 3-axis gyroscope and 3-axis accelerometer for precision kinematic measurements.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h3>Team Information</h3>
+                    <p><strong>Developed by:</strong> Sara Iyad Tarawneh</p>
+                    <p><strong>Institution:</strong> German Jordanian University</p>
+                    <p><strong>Department:</strong> Computer Engineering Department</p>
+                    <p><strong>Year:</strong> 2025</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>IntelliBand &copy; 2025 | German Jordanian University | Computer Engineering Department</p>
+            <p class="footer-creator">Built by Sara Iyad Tarawneh</p>
+        </div>
+    </footer>
+
+    <!-- App scripts for theme and loading screen -->
+    <script src="js/app.js"></script>
+</body>
+</html>
