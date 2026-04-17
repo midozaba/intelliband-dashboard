@@ -18,7 +18,7 @@
             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
             </svg>
-            <h2>IntelliBand</h2>
+            <h2 data-en="IntelliBand" data-ar="إنتيلي باند">IntelliBand</h2>
             <div class="pulse-ring"></div>
         </div>
     </div>
@@ -30,15 +30,16 @@
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
                 </svg>
-                IntelliBand
+                <span data-en="IntelliBand" data-ar="إنتيلي باند">IntelliBand</span>
             </a>
-            <h1 class="page-title">Head Impact Monitoring System</h1>
+            <h1 class="page-title" data-en="Head Impact Monitoring System" data-ar="نظام مراقبة اصطدام الرأس">Head Impact Monitoring System</h1>
             <nav class="header-nav">
-                <a href="index.html" class="nav-link">Dashboard</a>
+                <a href="index.html" class="nav-link" data-en="Dashboard" data-ar="لوحة القيادة">Dashboard</a>
             </nav>
         </div>
         <div class="header-right">
             <div class="header-controls">
+                <button id="btn-lang" class="lang-btn" title="Toggle Language">العربية</button>
                 <button id="btn-theme" class="icon-btn" title="Toggle Theme">🌙</button>
             </div>
         </div>
@@ -47,48 +48,48 @@
     <main class="dashboard-main about-main">
         <section class="card article-card">
             <div class="card-header">
-                <h2>About IntelliBand</h2>
+                <h2 data-en="About IntelliBand" data-ar="عن إنتيلي باند">About IntelliBand</h2>
             </div>
             <div class="card-content prose">
                 <div class="about-section">
-                    <h3>What is IntelliBand?</h3>
-                    <p>IntelliBand is an advanced, real-time head impact monitoring system designed for athletes, industrial workers, and individuals in high-risk environments. It continuously tracks acceleration and rotational forces to detect potential concussive events and trigger immediate alerts.</p>
+                    <h3 data-en="What is IntelliBand?" data-ar="ما هو إنتيلي باند؟">What is IntelliBand?</h3>
+                    <p data-en="IntelliBand is an advanced, real-time head impact monitoring system designed for athletes, industrial workers, and individuals in high-risk environments. It continuously tracks acceleration and rotational forces to detect potential concussive events and trigger immediate alerts." data-ar="إنتيلي باند هو نظام متقدم لمراقبة اصطدام الرأس في الوقت الفعلي مصمم للرياضيين والعمال في القطاع الصناعي والأفراد في بيئات عالية المخاطر. يقوم بتتبع قوى التسارع والدوران باستمرار لاكتشاف الأحداث الارتجاجية المحتملة وإطلاق تنبيهات فورية.">IntelliBand is an advanced, real-time head impact monitoring system designed for athletes, industrial workers, and individuals in high-risk environments. It continuously tracks acceleration and rotational forces to detect potential concussive events and trigger immediate alerts.</p>
                 </div>
                 
                 <div class="about-section">
-                    <h3>How it Works</h3>
-                    <p>The wearable device streams high-frequency motion data via serial communication to this dashboard. The dashboard processes the live telemetry—measuring G-forces and angular velocity—against medical safety thresholds. When critical forces are detected, visual and auditory alarms alert coaches, supervisors, or medical personnel instantly.</p>
+                    <h3 data-en="How it Works" data-ar="كيف يعمل">How it Works</h3>
+                    <p data-en="The wearable device streams high-frequency motion data via serial communication to this dashboard. The dashboard processes the live telemetry—measuring G-forces and angular velocity—against medical safety thresholds. When critical forces are detected, visual and auditory alarms alert coaches, supervisors, or medical personnel instantly." data-ar="يقوم الجهاز القابل للارتداء ببث بيانات حركة عالية التردد عبر الاتصال التسلسلي إلى لوحة القيادة هذه. تعالج لوحة القيادة القياسات الحية عن بُعد - بقياس قوى التسارع (G-forces) والسرعة الزاوية - مقابل عتبات السلامة الطبية. عند اكتشاف قوى حرجة، تنبه الإنذارات المرئية والمسموعة المدربين أو المشرفين أو العاملين في المجال الطبي على الفور.">The wearable device streams high-frequency motion data via serial communication to this dashboard. The dashboard processes the live telemetry—measuring G-forces and angular velocity—against medical safety thresholds. When critical forces are detected, visual and auditory alarms alert coaches, supervisors, or medical personnel instantly.</p>
                 </div>
 
                 <div class="about-section">
-                    <h3>Risk Levels Explained</h3>
+                    <h3 data-en="Risk Levels Explained" data-ar="شرح مستويات الخطر">Risk Levels Explained</h3>
                     <ul class="risk-list">
-                        <li><span class="history-risk safe">SAFE</span> Normal movement. Forces are within standard safe operational thresholds.</li>
-                        <li><span class="history-risk warning">WARNING</span> Elevated forces detected. Monitor the individual closely for symptoms.</li>
-                        <li><span class="history-risk danger">DANGER</span> Concussive-level impact threshold breached. Immediate medical evaluation is recommended.</li>
+                        <li><span class="history-risk safe" data-en="SAFE" data-ar="آمن">SAFE</span> <span data-en="Normal movement. Forces are within standard safe operational thresholds." data-ar="حركة طبيعية. القوى ضمن عتبات التشغيل الآمنة القياسية.">Normal movement. Forces are within standard safe operational thresholds.</span></li>
+                        <li><span class="history-risk warning" data-en="WARNING" data-ar="تحذير">WARNING</span> <span data-en="Elevated forces detected. Monitor the individual closely for symptoms." data-ar="تم اكتشاف قوى مرتفعة. راقب الفرد عن كثب بحثًا عن الأعراض.">Elevated forces detected. Monitor the individual closely for symptoms.</span></li>
+                        <li><span class="history-risk danger" data-en="DANGER" data-ar="خطر">DANGER</span> <span data-en="Concussive-level impact threshold breached. Immediate medical evaluation is recommended." data-ar="تم تجاوز عتبة تأثير مستوى الارتجاج. يوصى بالتقييم الطبي الفوري.">Concussive-level impact threshold breached. Immediate medical evaluation is recommended.</span></li>
                     </ul>
                 </div>
 
                 <div class="about-section">
-                    <h3>Hardware Components</h3>
+                    <h3 data-en="Hardware Components" data-ar="مكونات الأجهزة">Hardware Components</h3>
                     <div class="grid-2-cols">
                         <div class="hardware-box">
-                            <h4>ESP32 Microcontroller</h4>
-                            <p>A low-power, highly-integrated Wi-Fi and Bluetooth MCU functioning as the core microprocessor. It handles data polling, minimal filtering, and streams serial data robustly.</p>
+                            <h4 data-en="ESP32 Microcontroller" data-ar="متحكم ESP32 الدقيق">ESP32 Microcontroller</h4>
+                            <p data-en="A low-power, highly-integrated Wi-Fi and Bluetooth MCU functioning as the core microprocessor. It handles data polling, minimal filtering, and streams serial data robustly." data-ar="متحكم دقيق (MCU) منخفض الطاقة وعالي التكامل مزود بشبكة Wi-Fi و Bluetooth يعمل كمعالج دقيق أساسي. يتعامل مع استطلاع البيانات والحد الأدنى من التصفية ويبث البيانات التسلسلية بقوة.">A low-power, highly-integrated Wi-Fi and Bluetooth MCU functioning as the core microprocessor. It handles data polling, minimal filtering, and streams serial data robustly.</p>
                         </div>
                         <div class="hardware-box">
-                            <h4>ICM-20948 IMU</h4>
-                            <p>A world's lowest power 9-axis motion tracking device. We utilize its 3-axis gyroscope and 3-axis accelerometer for precision kinematic measurements.</p>
+                            <h4 data-en="ICM-20948 IMU" data-ar="مستشعر القصور الذاتي ICM-20948">ICM-20948 IMU</h4>
+                            <p data-en="A world's lowest power 9-axis motion tracking device. We utilize its 3-axis gyroscope and 3-axis accelerometer for precision kinematic measurements." data-ar="أقل جهاز تتبع حركة بـ 9 محاور استهلاكاً للطاقة في العالم. نحن نستخدم الجيروسكوب ثلاثي المحاور ومقياس التسارع ثلاثي المحاور الخاص به للحصول على قياسات حركية دقيقة.">A world's lowest power 9-axis motion tracking device. We utilize its 3-axis gyroscope and 3-axis accelerometer for precision kinematic measurements.</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="about-section">
-                    <h3>Team Information</h3>
-                    <p><strong>Developed by:</strong> Sara Iyad Tarawneh</p>
-                    <p><strong>Institution:</strong> German Jordanian University</p>
-                    <p><strong>Department:</strong> Computer Engineering Department</p>
-                    <p><strong>Year:</strong> 2025</p>
+                    <h3 data-en="Team Information" data-ar="معلومات الفريق">Team Information</h3>
+                    <p><strong data-en="Developed by:" data-ar="تم التطوير بواسطة:">Developed by:</strong> <span data-en="Sara Iyad Tarawneh" data-ar="سارة إياد الطراونة">Sara Iyad Tarawneh</span></p>
+                    <p><strong data-en="Institution:" data-ar="المؤسسة:">Institution:</strong> <span data-en="German Jordanian University" data-ar="الجامعة الألمانية الأردنية">German Jordanian University</span></p>
+                    <p><strong data-en="Department:" data-ar="القسم:">Department:</strong> <span data-en="Computer Engineering Department" data-ar="قسم هندسة الحاسوب">Computer Engineering Department</span></p>
+                    <p><strong data-en="Year:" data-ar="السنة:">Year:</strong> <span data-en="2025" data-ar="2025">2025</span></p>
                 </div>
             </div>
         </section>
@@ -96,12 +97,13 @@
 
     <footer class="site-footer">
         <div class="footer-content">
-            <p>IntelliBand &copy; 2025 | German Jordanian University | Computer Engineering Department</p>
-            <p class="footer-creator">Built by Sara Iyad Tarawneh</p>
+            <p data-en="IntelliBand &copy; 2025 | German Jordanian University | Computer Engineering Department" data-ar="إنتيلي باند &copy; 2025 | الجامعة الألمانية الأردنية | قسم هندسة الحاسوب">IntelliBand &copy; 2025 | German Jordanian University | Computer Engineering Department</p>
+            <p class="footer-creator" data-en="Built by Sara Iyad Tarawneh" data-ar="تم البناء بواسطة سارة إياد الطراونة">Built by Sara Iyad Tarawneh</p>
         </div>
     </footer>
 
     <!-- App scripts for theme and loading screen -->
     <script src="js/app.js"></script>
+    <script src="js/lang.js"></script>
 </body>
 </html>

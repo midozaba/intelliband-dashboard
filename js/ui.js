@@ -76,6 +76,11 @@ function updateUI(acc, gyro, risk, score) {
     if (risk === 'DANGER' && lastRiskState !== 'DANGER') {
         sessionStats.dangerEvents++;
         updateDangerBadge();
+        
+        // Notify Onyx AI Assistant
+        if (window.Onyx && window.Onyx.notifyDanger) {
+            window.Onyx.notifyDanger();
+        }
     }
     lastRiskState = risk;
 

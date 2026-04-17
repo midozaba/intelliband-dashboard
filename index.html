@@ -215,6 +215,45 @@
             <p class="footer-creator">Built by Sara Iyad Tarawneh</p>
         </div>
     </footer>
+
+    <!-- Chatbot Container -->
+    <div class="chatbot-wrapper">
+        <button id="chatbot-btn" class="chatbot-btn" title="Chat with Onyx">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+            </svg>
+        </button>
+        <div id="chatbot-panel" class="chatbot-panel">
+            <div class="chatbot-header">
+                <div class="chatbot-title">
+                    <span class="chatbot-avatar"></span>
+                    Onyx
+                </div>
+                <div style="display: flex; align-items: center; gap: 0.75rem;">
+                    <button id="chatbot-clear" title="Clear Chat" style="background: none; border: none; color: var(--text-muted); font-size: 0.8rem; cursor: pointer;">Clear</button>
+                    <button id="chatbot-close" class="chatbot-close">&times;</button>
+                </div>
+            </div>
+            <div id="chat-messages" class="chatbot-messages">
+                <!-- Messages go here -->
+            </div>
+            <div class="chatbot-input-area">
+                <input type="text" id="chat-input" placeholder="Ask Onyx..." autocomplete="off" />
+                <button id="chat-send" class="icon-btn chat-send-btn">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+            <div id="chatbot-chips" class="chatbot-chips">
+                <button class="chip-btn">What does DANGER mean?</button>
+                <button class="chip-btn">How do I use the simulator?</button>
+                <button class="chip-btn">What's a normal reading?</button>
+                <button class="chip-btn">How do I export a report?</button>
+            </div>
+        </div>
+    </div>
     
     <!-- Application Logic Modules -->
     <script src="js/ui.js"></script>
@@ -222,5 +261,7 @@
     <script src="js/simulator.js"></script>
     <script src="js/serial.js"></script>
     <script src="js/app.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/chatbot.js"></script>
 </body>
 </html>
